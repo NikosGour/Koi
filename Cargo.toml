@@ -3,9 +3,19 @@ name = "Koi"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "server"
+path = "src/server/main.rs"
+
+[[bin]]
+name = "client"
+path = "src/client/main.rs"
+
 [profile.dev]
 debug = "full"
 strip = false
 
 [dependencies]
+tokio = { version = "1.54.1", features = ["full"] }
 rodio = { version = "0.23.0", features = ["tracing", "recording"] }
+futures = "0.3.34"

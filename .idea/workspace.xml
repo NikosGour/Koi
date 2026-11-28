@@ -12,14 +12,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e7c976c0-5dee-46d7-8da1-ba160cc64eb2" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Koi.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Koi.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +22,13 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Rust File" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
@@ -35,62 +37,65 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0454366411662597" />
-      <entry key="MS500" value="1.5392020910551407" />
-      <entry key="S2" value="2.0685560084137644" />
-      <entry key="S5" value="2.958635932326107" />
-      <entry key="S10" value="4.0418190029144885" />
-      <entry key="S30" value="5.999262045640091" />
-      <entry key="S60" value="7.335227335904095" />
-      <entry key="M2" value="10.467040146482178" />
-      <entry key="M5" value="19.11317808187619" />
-      <entry key="M10" value="28.498655775664652" />
-      <entry key="M15" value="34.21924314421954" />
-      <entry key="M30" value="42.52532821401029" />
-      <entry key="H1" value="48.10674026678793" />
-      <entry key="H2" value="51.36833017282583" />
-      <entry key="H4" value="53.134951051666114" />
-      <entry key="D1" value="54.68205581824682" />
-      <entry key="W1" value="54.954401853548184" />
+      <entry key="MS100" value="1.7035707893748698E-20" />
+      <entry key="MS500" value="1.1145886230517293E-4" />
+      <entry key="S2" value="0.1843522297132533" />
+      <entry key="S5" value="1.574325265898159" />
+      <entry key="S10" value="4.456703991258303" />
+      <entry key="S30" value="13.484677491771295" />
+      <entry key="S60" value="20.696544263340254" />
+      <entry key="M2" value="27.919848797845397" />
+      <entry key="M5" value="40.35378290306023" />
+      <entry key="M10" value="60.74090958383223" />
+      <entry key="M15" value="81.40985903330743" />
+      <entry key="M30" value="131.34720207582004" />
+      <entry key="H1" value="193.17952256612045" />
+      <entry key="H2" value="265.83410570882796" />
+      <entry key="H4" value="340.5535673541613" />
+      <entry key="D1" value="462.23853344203434" />
+      <entry key="W1" value="494.2003555172296" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.622773862380999E-4" />
-      <entry key="MS500" value="0.2131312918747409" />
-      <entry key="S2" value="1.2005149379767999" />
-      <entry key="S5" value="2.151513661793585" />
-      <entry key="S10" value="2.8388305272716927" />
-      <entry key="S30" value="3.637241005093587" />
-      <entry key="S60" value="4.49973090792729" />
-      <entry key="M2" value="6.0989885937867765" />
-      <entry key="M5" value="9.215623666297452" />
-      <entry key="M10" value="12.576548968883008" />
-      <entry key="M15" value="14.806210719565689" />
-      <entry key="M30" value="18.290349140819792" />
-      <entry key="H1" value="20.77981880707959" />
-      <entry key="H2" value="22.28443113551445" />
-      <entry key="H4" value="23.113822408270053" />
-      <entry key="D1" value="23.848174972770824" />
-      <entry key="W1" value="23.97820708501698" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000006466" />
+      <entry key="S2" value="1.0008967540647482" />
+      <entry key="S5" value="1.0604056198420322" />
+      <entry key="S10" value="1.2469884149974517" />
+      <entry key="S30" value="1.8138778648411091" />
+      <entry key="S60" value="2.5444456138346014" />
+      <entry key="M2" value="3.584763059070021" />
+      <entry key="M5" value="6.234833109957003" />
+      <entry key="M10" value="10.876015494219997" />
+      <entry key="M15" value="14.81930538670811" />
+      <entry key="M30" value="22.66262192507468" />
+      <entry key="H1" value="31.877289132616884" />
+      <entry key="H2" value="44.71309128461785" />
+      <entry key="H4" value="60.853936204353026" />
+      <entry key="D1" value="92.9152574766517" />
+      <entry key="W1" value="102.26904801132453" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9032792629470782" />
-      <entry key="MS500" value="1.5655471268187846" />
-      <entry key="S2" value="2.9049810066459" />
-      <entry key="S5" value="4.778636689257584" />
-      <entry key="S10" value="6.634052108429012" />
-      <entry key="S30" value="9.519628725120244" />
-      <entry key="S60" value="11.763028177479908" />
-      <entry key="M2" value="16.516142860848323" />
-      <entry key="M5" value="28.293431560984363" />
-      <entry key="M10" value="41.04763370130859" />
-      <entry key="M15" value="49.00253131237244" />
-      <entry key="M30" value="60.800614928640655" />
-      <entry key="H1" value="68.87773006845597" />
-      <entry key="H2" value="73.64795307631704" />
-      <entry key="H4" value="76.24626062217023" />
-      <entry key="D1" value="78.52979592279897" />
-      <entry key="W1" value="78.93254640799735" />
+      <entry key="MS100" value="0.005190178961314496" />
+      <entry key="MS500" value="0.3492798627253927" />
+      <entry key="S2" value="0.9532604234173594" />
+      <entry key="S5" value="2.525678272273764" />
+      <entry key="S10" value="5.627850016672769" />
+      <entry key="S30" value="15.245573592499657" />
+      <entry key="S60" value="23.199580169927316" />
+      <entry key="M2" value="31.473846598855786" />
+      <entry key="M5" value="46.55830230419482" />
+      <entry key="M10" value="71.5785394877881" />
+      <entry key="M15" value="96.18781433645694" />
+      <entry key="M30" value="153.97111375396162" />
+      <entry key="H1" value="225.0273517728865" />
+      <entry key="H2" value="310.527393637853" />
+      <entry key="H4" value="401.3951938173549" />
+      <entry key="D1" value="555.1510675474098" />
+      <entry key="W1" value="596.4689881095234" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3,
@@ -107,7 +112,9 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Cargo.Run Client.executor": "Run",
     "Cargo.Run Koi.executor": "Run",
+    "Cargo.Run Server.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -116,20 +123,64 @@
     "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/Users/nikosgourn/RustroverProjects/Koi",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
     "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
+    "org.rust.disableDetachedFileInspectionC:/Users/nikosgourn/RustroverProjects/Koi/src/server/main.rs": "true",
     "org.rust.first.attach.projects": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "project.propDebugger"
   }
 }]]></component>
-  <component name="RunManager" selected="Cargo.Run Koi">
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\nikosgourn\RustroverProjects\Koi\src" />
+      <recent name="C:\Users\nikosgourn\RustroverProjects\Koi\src\sound" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Cargo.Run Client">
+    <configuration name="Run Client" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="command" value="run --bin client" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Run Koi" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="buildProfileId" value="dev" />
       <option name="command" value="run --package Koi --bin Koi" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Run Server" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="command" value="run --bin server" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -162,6 +213,12 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Cargo.Run Koi" />
+      <item itemvalue="Cargo.Run Server" />
+      <item itemvalue="Cargo.Run Client" />
+      <item itemvalue="Cargo.Test Koi" />
+    </list>
   </component>
   <component name="RustProjectSettings">
     <option name="toolchainHomeDirectory" value="$USER_HOME$/.cargo/bin" />
