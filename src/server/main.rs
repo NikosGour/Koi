@@ -1,7 +1,7 @@
 mod network;
 
 use crate::network::Server;
-use tracing::{info, instrument};
+use tracing::info;
 
 #[tokio::main]
 async fn main() {

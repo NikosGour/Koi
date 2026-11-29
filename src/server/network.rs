@@ -7,6 +7,7 @@ pub struct Server {
     sock: UdpSocket,
 }
 
+#[allow(dead_code)]
 impl Server {
     pub async fn new(address: &str) -> Self {
         let sock = UdpSocket::bind(address).await.expect("should bind");

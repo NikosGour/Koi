@@ -8,6 +8,7 @@ pub struct Client {
     sock: UdpSocket,
 }
 
+#[allow(dead_code)]
 impl Client {
     pub async fn new() -> Self {
         let sock = UdpSocket::bind(SELF_ADDRESS).await.expect("should bind");
@@ -25,7 +26,7 @@ impl Client {
         sock.writable().await.expect("should be writable");
         Client { sock }
     }
-    
+
     pub async fn send_to(&self, frame: UdpFrame) -> io::Result<usize>{
         let frame_b: Vec<u8> = frame.try_into().expect("frame parses into bytes");
         self.sock.send_to(&frame_b, SERVER_ADDRESS).await
