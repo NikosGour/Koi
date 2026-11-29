@@ -1,13 +1,17 @@
 mod network;
 
 use crate::network::Client;
-use koi::core::UdpFrame;
+use koi::core::{ColoredFieldFormatter, UdpFrame};
 use tracing::{error, info};
+use tracing_subscriber::fmt::format;
 
 const SERVER_ADDRESS: &str = "localhost:3333";
 #[tokio::main]
 async fn main() {
-    tracing_subscriber::fmt().with_env_filter("debug").init();
+    tracing_subscriber::fmt()
+        .with_env_filter("debug")
+        .fmt_fields(ColoredFieldFormatter::formatter())
+        .init();
     multiple_conns().await;
 }
 
