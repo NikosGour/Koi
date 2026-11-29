@@ -11,10 +11,9 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e7c976c0-5dee-46d7-8da1-ba160cc64eb2" name="Changes" comment="">
+    <list default="true" id="e7c976c0-5dee-46d7-8da1-ba160cc64eb2" name="Changes" comment="add udp server and client">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/client/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/client/main.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,61 +36,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7035707893748698E-20" />
-      <entry key="MS500" value="1.1145886230517293E-4" />
-      <entry key="S2" value="0.1843522297132533" />
-      <entry key="S5" value="1.574325265898159" />
-      <entry key="S10" value="4.456703991258303" />
-      <entry key="S30" value="13.484677491771295" />
-      <entry key="S60" value="20.696544263340254" />
-      <entry key="M2" value="27.919848797845397" />
-      <entry key="M5" value="40.35378290306023" />
-      <entry key="M10" value="60.74090958383223" />
-      <entry key="M15" value="81.40985903330743" />
-      <entry key="M30" value="131.34720207582004" />
-      <entry key="H1" value="193.17952256612045" />
-      <entry key="H2" value="265.83410570882796" />
-      <entry key="H4" value="340.5535673541613" />
-      <entry key="D1" value="462.23853344203434" />
-      <entry key="W1" value="494.2003555172296" />
+      <entry key="MS100" value="2.1553267467286595E-196" />
+      <entry key="MS500" value="7.357031641746974E-40" />
+      <entry key="S2" value="1.6598370959901832E-10" />
+      <entry key="S5" value="1.489136057545075E-4" />
+      <entry key="S10" value="0.019434526899153787" />
+      <entry key="S30" value="1.0504344829511567" />
+      <entry key="S60" value="5.472600565339149" />
+      <entry key="M2" value="17.519416720651066" />
+      <entry key="M5" value="43.977072151878026" />
+      <entry key="M10" value="72.39869065902148" />
+      <entry key="M15" value="96.39133864956595" />
+      <entry key="M30" value="156.6702150091647" />
+      <entry key="H1" value="237.21603833660498" />
+      <entry key="H2" value="329.79719160677473" />
+      <entry key="H4" value="421.69765894746473" />
+      <entry key="D1" value="567.9617529822752" />
+      <entry key="W1" value="606.0872781031204" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000006466" />
-      <entry key="S2" value="1.0008967540647482" />
-      <entry key="S5" value="1.0604056198420322" />
-      <entry key="S10" value="1.2469884149974517" />
-      <entry key="S30" value="1.8138778648411091" />
-      <entry key="S60" value="2.5444456138346014" />
-      <entry key="M2" value="3.584763059070021" />
-      <entry key="M5" value="6.234833109957003" />
-      <entry key="M10" value="10.876015494219997" />
-      <entry key="M15" value="14.81930538670811" />
-      <entry key="M30" value="22.66262192507468" />
-      <entry key="H1" value="31.877289132616884" />
-      <entry key="H2" value="44.71309128461785" />
-      <entry key="H4" value="60.853936204353026" />
-      <entry key="D1" value="92.9152574766517" />
-      <entry key="W1" value="102.26904801132453" />
+      <entry key="MS500" value="1.0000005166096977" />
+      <entry key="S2" value="1.0499090923682006" />
+      <entry key="S5" value="1.6282516738764172" />
+      <entry key="S10" value="2.579726997716975" />
+      <entry key="S30" value="4.525599012714478" />
+      <entry key="S60" value="6.198181086981138" />
+      <entry key="M2" value="8.929236670360366" />
+      <entry key="M5" value="15.924981836466257" />
+      <entry key="M10" value="23.97393078170908" />
+      <entry key="M15" value="29.98197432174665" />
+      <entry key="M30" value="42.48255495240362" />
+      <entry key="H1" value="56.773884350837236" />
+      <entry key="H2" value="73.59039272039097" />
+      <entry key="H4" value="92.74802545919478" />
+      <entry key="D1" value="129.394093740447" />
+      <entry key="W1" value="140.030777770258" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.005190178961314496" />
-      <entry key="MS500" value="0.3492798627253927" />
-      <entry key="S2" value="0.9532604234173594" />
-      <entry key="S5" value="2.525678272273764" />
-      <entry key="S10" value="5.627850016672769" />
-      <entry key="S30" value="15.245573592499657" />
-      <entry key="S60" value="23.199580169927316" />
-      <entry key="M2" value="31.473846598855786" />
-      <entry key="M5" value="46.55830230419482" />
-      <entry key="M10" value="71.5785394877881" />
-      <entry key="M15" value="96.18781433645694" />
-      <entry key="M30" value="153.97111375396162" />
-      <entry key="H1" value="225.0273517728865" />
-      <entry key="H2" value="310.527393637853" />
-      <entry key="H4" value="401.3951938173549" />
-      <entry key="D1" value="555.1510675474098" />
-      <entry key="W1" value="596.4689881095234" />
+      <entry key="MS100" value="0.0017848270512292983" />
+      <entry key="MS500" value="0.2820457459050034" />
+      <entry key="S2" value="0.7663504641054804" />
+      <entry key="S5" value="1.4232834229250166" />
+      <entry key="S10" value="2.4122693832114517" />
+      <entry key="S30" value="5.440494873987428" />
+      <entry key="S60" value="11.559473535224214" />
+      <entry key="M2" value="26.3542776107255" />
+      <entry key="M5" value="59.822063638879726" />
+      <entry key="M10" value="96.30606357331331" />
+      <entry key="M15" value="126.31373633497024" />
+      <entry key="M30" value="199.10340689849488" />
+      <entry key="H1" value="293.95236539683464" />
+      <entry key="H2" value="403.362066372018" />
+      <entry key="H4" value="514.4298246615901" />
+      <entry key="D1" value="697.3523792538418" />
+      <entry key="W1" value="746.1175288714134" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -110,33 +109,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Cargo.Run Client.executor": "Run",
-    "Cargo.Run Koi.executor": "Run",
-    "Cargo.Run Server.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.rust.reset.selective.auto.import": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/nikosgourn/RustroverProjects/Koi",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
-    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
-    "org.rust.disableDetachedFileInspectionC:/Users/nikosgourn/RustroverProjects/Koi/src/server/main.rs": "true",
-    "org.rust.first.attach.projects": "true",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "project.propDebugger"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Cargo.Run Client.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run Koi.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run Server.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/nikosgourn/RustroverProjects/Koi&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;org.rust.disableDetachedFileInspectionC:/Users/nikosgourn/RustroverProjects/Koi/src/server/main.rs&quot;: &quot;true&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propDebugger&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\nikosgourn\RustroverProjects\Koi\src" />
@@ -235,6 +234,10 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add udp server and client" />
+    <option name="LAST_COMMIT_MESSAGE" value="add udp server and client" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
