@@ -1,4 +1,5 @@
 use tokio::net::UdpSocket;
+use koi::core::UdpFrame;
 
 const SELF_ADDRESS: &str = "localhost:0";
 const SERVER_ADDRESS: &str = "localhost:3333";
@@ -11,12 +12,13 @@ async fn main() {
         handles.spawn(async move {
             let msg = "Hello worldα";
             for (_, c) in msg.char_indices() {
-                let frame = format!("{i},{c}");
+                let frame = UdpFrame{index: i, c };
+                let frame_b: Vec<u8> = frame.clone().try_into().expect("frame parses into bytes");
                 let n = client
-                    .send_to(frame.as_bytes(), SERVER_ADDRESS)
+                    .send_to(&frame_b, SERVER_ADDRESS)
                     .await
                     .unwrap();
-                println!("Sent {n} bytes: `{frame}`")
+                println!("Sent {n} bytes: `{:?}`, {:?}",frame, frame_b)
             }
         });
     }

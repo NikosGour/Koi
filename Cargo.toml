@@ -1,5 +1,5 @@
 [package]
-name = "Koi"
+name = "koi"
 version = "0.1.0"
 edition = "2024"
 
@@ -17,5 +17,6 @@ strip = false
 
 [dependencies]
 tokio = { version = "1.54.1", features = ["full"] }
+serde = { version = "1.0.229", features = ["default", "derive"] }
+bincode = { version = "1.*" }
 rodio = { version = "0.23.0", features = ["tracing", "recording"] }
-futures = "0.3.34"

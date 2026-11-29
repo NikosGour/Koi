@@ -1,4 +1,3 @@
-use std::arch::x86_64::_mm256_i32gather_epi64;
 use rodio::microphone::MicrophoneBuilder;
 use rodio::{Player, Source};
 use std::error::Error;
