@@ -11,12 +11,13 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e7c976c0-5dee-46d7-8da1-ba160cc64eb2" name="Changes" comment="make the client get multiple sockets for testing">
+    <list default="true" id="e7c976c0-5dee-46d7-8da1-ba160cc64eb2" name="Changes" comment="introduce tracing + abstract away socket code">
+      <change afterPath="$PROJECT_DIR$/src/client/network.rs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/server/network.rs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/client/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/client/main.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main.rs" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/server/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/server/main.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -40,61 +41,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7933509031783968E-5" />
-      <entry key="MS500" value="0.35733022485711263" />
-      <entry key="S2" value="3.066736956812928" />
-      <entry key="S5" value="5.363683284864852" />
-      <entry key="S10" value="7.0651292071609655" />
-      <entry key="S30" value="10.75400230465005" />
-      <entry key="S60" value="14.053465342773656" />
-      <entry key="M2" value="20.35999946176384" />
-      <entry key="M5" value="43.797115742896985" />
-      <entry key="M10" value="83.29594573340539" />
-      <entry key="M15" value="114.96369908282995" />
-      <entry key="M30" value="173.3541857208189" />
-      <entry key="H1" value="243.50952319132963" />
-      <entry key="H2" value="360.69751738474093" />
-      <entry key="H4" value="519.7218670517149" />
-      <entry key="D1" value="829.2066600989752" />
-      <entry key="W1" value="917.6758111323256" />
+      <entry key="MS100" value="4.5292775491824595E-10" />
+      <entry key="MS500" value="0.013527133836244664" />
+      <entry key="S2" value="0.34103709942279775" />
+      <entry key="S5" value="0.653329715055452" />
+      <entry key="S10" value="0.8988112383017333" />
+      <entry key="S30" value="1.864863220530527" />
+      <entry key="S60" value="2.6373569173177946" />
+      <entry key="M2" value="3.2218290269025855" />
+      <entry key="M5" value="3.8345329447875534" />
+      <entry key="M10" value="9.422018981796132" />
+      <entry key="M15" value="24.33313969827184" />
+      <entry key="M30" value="91.67982669016487" />
+      <entry key="H1" value="224.99074672039404" />
+      <entry key="H2" value="427.85206584974895" />
+      <entry key="H4" value="686.5465520974127" />
+      <entry key="D1" value="1218.5525368168853" />
+      <entry key="W1" value="1379.8126590381232" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000164" />
-      <entry key="S5" value="1.000003055839166" />
-      <entry key="S10" value="1.0017485503948904" />
-      <entry key="S30" value="1.1392008563374683" />
-      <entry key="S60" value="1.6881896037275328" />
-      <entry key="M2" value="3.4284384649149366" />
-      <entry key="M5" value="9.608817217364937" />
-      <entry key="M10" value="19.551168387158985" />
-      <entry key="M15" value="27.44468420200649" />
-      <entry key="M30" value="41.84565975956937" />
-      <entry key="H1" value="58.220633656059434" />
-      <entry key="H2" value="83.2683532298202" />
-      <entry key="H4" value="116.84463051313296" />
-      <entry key="D1" value="187.29283291362694" />
-      <entry key="W1" value="208.935903468057" />
+      <entry key="MS100" value="1.0000028511986707" />
+      <entry key="MS500" value="1.0778046397113856" />
+      <entry key="S2" value="1.5281465968894241" />
+      <entry key="S5" value="1.7831461705621439" />
+      <entry key="S10" value="2.021319933082494" />
+      <entry key="S30" value="3.0105138385510193" />
+      <entry key="S60" value="3.749404662053701" />
+      <entry key="M2" value="4.292098580458729" />
+      <entry key="M5" value="4.730606104752866" />
+      <entry key="M10" value="5.879615627760499" />
+      <entry key="M15" value="8.59923652429373" />
+      <entry key="M30" value="20.95049472672306" />
+      <entry key="H1" value="47.2681975112717" />
+      <entry key="H2" value="89.77736976459187" />
+      <entry key="H4" value="144.94177959852877" />
+      <entry key="D1" value="263.20348296609495" />
+      <entry key="W1" value="300.8543436862972" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.004694076590841642" />
-      <entry key="MS500" value="0.6932546107536101" />
-      <entry key="S2" value="3.8184572549868356" />
-      <entry key="S5" value="6.25128290707351" />
-      <entry key="S10" value="7.999878931433284" />
-      <entry key="S30" value="11.844006415639106" />
-      <entry key="S60" value="15.693135624781428" />
-      <entry key="M2" value="23.74005667965369" />
-      <entry key="M5" value="53.3546043942206" />
-      <entry key="M10" value="102.79034284341598" />
-      <entry key="M15" value="142.3521275546378" />
-      <entry key="M30" value="215.15386997661975" />
-      <entry key="H1" value="301.6963837147989" />
-      <entry key="H2" value="443.9402137209302" />
-      <entry key="H4" value="636.5479266359107" />
-      <entry key="D1" value="1016.4945743680856" />
-      <entry key="W1" value="1126.6109372901215" />
+      <entry key="MS100" value="4.462100740056877E-4" />
+      <entry key="MS500" value="0.23494891258850717" />
+      <entry key="S2" value="1.2371468159803463" />
+      <entry key="S5" value="2.0478967686476355" />
+      <entry key="S10" value="2.6755729005935787" />
+      <entry key="S30" value="4.741603972664344" />
+      <entry key="S60" value="6.300464990442418" />
+      <entry key="M2" value="7.463570198688171" />
+      <entry key="M5" value="8.542657001368859" />
+      <entry key="M10" value="15.287322608371666" />
+      <entry key="M15" value="32.91790848555397" />
+      <entry key="M30" value="112.611553481415" />
+      <entry key="H1" value="272.23645352326884" />
+      <entry key="H2" value="517.606430123148" />
+      <entry key="H4" value="831.468541041843" />
+      <entry key="D1" value="1481.7497413373874" />
+      <entry key="W1" value="1680.6659741295323" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -115,6 +116,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Cargo.Run Audio.executor": "Debug",
     "Cargo.Run Client.executor": "Run",
     "Cargo.Run Koi.executor": "Run",
     "Cargo.Run Server.executor": "Run",
@@ -138,7 +140,7 @@
     "org.rust.disableDetachedFileInspectionC:/Users/nikosgourn/RustroverProjects/Koi/src/server/main.rs": "true",
     "org.rust.first.attach.projects": "true",
     "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "project.propDebugger"
+    "settings.editor.selected.configurable": "vcs.Git"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -148,9 +150,10 @@
       <recent name="C:\Users\nikosgourn\RustroverProjects\Koi\src\sound" />
     </key>
   </component>
-  <component name="RunManager" selected="Cargo.Run Koi">
-    <configuration name="Run Client" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
-      <option name="command" value="run --bin client" />
+  <component name="RunManager" selected="Cargo.Run Server">
+    <configuration name="Run Audio" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="buildProfileId" value="dev" />
+      <option name="command" value="run --package koi --bin audio" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -166,9 +169,8 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Run Koi" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
-      <option name="buildProfileId" value="dev" />
-      <option name="command" value="run --package koi --bin koi" />
+    <configuration name="Run Client" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="command" value="run --bin client" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -219,7 +221,7 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Cargo.Run Koi" />
+      <item itemvalue="Cargo.Run Audio" />
       <item itemvalue="Cargo.Run Server" />
       <item itemvalue="Cargo.Run Client" />
       <item itemvalue="Cargo.Test Koi" />
@@ -244,30 +246,27 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add udp server and client" />
     <MESSAGE value="make the client get multiple sockets for testing" />
-    <option name="LAST_COMMIT_MESSAGE" value="make the client get multiple sockets for testing" />
+    <MESSAGE value="make the server and client send and receive structs" />
+    <MESSAGE value="introduce tracing + abstract away socket code" />
+    <option name="LAST_COMMIT_MESSAGE" value="introduce tracing + abstract away socket code" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/src/audio/main.rs</url>
-          <line>23</line>
-          <option name="timeStamp" value="1" />
+          <url>file://$PROJECT_DIR$/src/server/main.rs</url>
+          <line>7</line>
+          <option name="timeStamp" value="15" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/src/audio/main.rs</url>
-          <line>39</line>
-          <option name="timeStamp" value="2" />
+          <url>file://$PROJECT_DIR$/src/server/main.rs</url>
+          <line>9</line>
+          <option name="timeStamp" value="16" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/src/audio/main.rs</url>
-          <line>32</line>
-          <option name="timeStamp" value="3" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/src/audio/main.rs</url>
-          <line>37</line>
-          <option name="timeStamp" value="4" />
+          <url>file://$PROJECT_DIR$/src/server/network.rs</url>
+          <line>11</line>
+          <option name="timeStamp" value="17" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

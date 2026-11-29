@@ -1,35 +1,37 @@
-use tokio::net::UdpSocket;
-use koi::core::UdpFrame;
+mod network;
 
-const SELF_ADDRESS: &str = "localhost:0";
+use crate::network::Client;
+use koi::core::UdpFrame;
+use tracing::{error, info};
+
 const SERVER_ADDRESS: &str = "localhost:3333";
 #[tokio::main]
 async fn main() {
+    tracing_subscriber::fmt().with_env_filter("debug").init();
+    multiple_conns().await;
+}
+
+async fn multiple_conns() {
     let mut handles = tokio::task::JoinSet::new();
     for i in 0..=10 {
-        let client = UdpSocket::bind(SELF_ADDRESS).await.unwrap();
-        let _ = client.writable().await;
+        let client = Client::new().await;
         handles.spawn(async move {
             let msg = "Hello worldα";
             for (_, c) in msg.char_indices() {
-                let frame = UdpFrame{index: i, c };
-                let frame_b: Vec<u8> = frame.clone().try_into().expect("frame parses into bytes");
-                let n = client
-                    .send_to(&frame_b, SERVER_ADDRESS)
-                    .await
-                    .unwrap();
-                println!("Sent {n} bytes: `{:?}`, {:?}",frame, frame_b)
+                let frame = UdpFrame { index: i, c };
+                let n = client.send_to(frame.clone()).await.unwrap();
+                info!(frame = ?frame, "Sent {n} bytes")
             }
         });
     }
 
     // let r = futures::future::join_all(handles).await;
-    println!("{}", handles.len());
+    info!("{}", handles.len());
     let mut i = 1;
     while let Some(h) = handles.join_next().await {
         match h {
-            Ok(x) => println!("Task {i}: finished: {x:?}"),
-            Err(x) => println!("Task {i}: error: {x:?}"),
+            Ok(res) => info!(task_id = i, result = ?res ,"Task finished"),
+            Err(err) => error!(task_id = i, error = ?err,"Task error"),
         };
         i += 1;
     }

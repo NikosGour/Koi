@@ -11,6 +11,10 @@ path = "src/server/main.rs"
 name = "client"
 path = "src/client/main.rs"
 
+[[bin]]
+name = "audio"
+path = "src/audio/main.rs"
+
 [profile.dev]
 debug = "full"
 strip = false
@@ -19,4 +23,7 @@ strip = false
 tokio = { version = "1.54.1", features = ["full"] }
 serde = { version = "1.0.229", features = ["default", "derive"] }
 bincode = { version = "1.*" }
+tracing = { version = "0.1.44", features = ["default"] }
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
+thiserror = { version = "2.0.21", features = ["default"] }
 rodio = { version = "0.23.0", features = ["tracing", "recording"] }
